@@ -1,6 +1,6 @@
 {
-  "version": 2,
-  "updated": "2026-01-03",
+  "version": 3,
+  "updated": "2026-08-17",
   "relays": [
     {
       "name": "relayer1",
@@ -31,6 +31,20 @@
       "pubkey": "c9b7e6e0159a821c3377cb584b88be2522066e6ae5feaa0fac1a73b801703959",
       "address": "46.62.171.242:9001",
       "roles": ["entry", "middle"]
+    },
+    {
+      "name": "grey-main",
+      "pubkey": "d85ed4af4023643e1d052cb0497c0531e623a8a9c6e3ab00ee11b4d34cf3f193",
+      "address": "31.13.208.166:9001",
+      "roles": ["entry", "middle"],
+      "operator": "grey0808"
+    }
+     {
+      "name": "grey-time",
+      "pubkey": "585aaad4fab9cb2949bea045fdd03764690f533736c93543df689ff250153331",
+      "address": "2.27.22.98:9001",
+      "roles": ["entry", "middle", "exit"],
+      "operator": "grey0808"
     }
   ]
 }
